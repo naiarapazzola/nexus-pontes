@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1794524135158,
+      "tag": "0000_nexuspontes_core",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1794528555432,
+      "tag": "0001_lock_internal_functions",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1794677565132,
+      "tag": "0002_restrict_catalog_reads",
+      "breakpoints": true
+    }
+  ]
+}
