@@ -20,9 +20,6 @@ Aplicação de conexão entre cidadãos, oportunidades de trabalho, qualificaç�
 | Verificações da entrega | [docs/VALIDACAO.md](docs/VALIDACAO.md) |
 | Histórico original do banco | `drizzle/migrations/` |
 
-O pacote não contém credenciais, matrículas ou registros pessoais de produção.
-Equipe: Eduardo Gonçalves da Luz Silva - Luís Gabriel da Silva - Matheus Lopes Viana Carvalho - Naiara Maia Pazzola - Breno Antônio Alexandrino da Silva
-Os scripts de inserção destinam-se a um banco isolado e não são executados automaticamente. 
 
 ## Execução local
 
@@ -44,8 +41,7 @@ bun run build
 
 ## Tecnologias
 
-React 19, TypeScript, TanStack Start/Router/Query, Tailwind CSS 4, Vite, PostgreSQL e Lovable Cloud. As versões efetivamente usadas estão em `package.json` e `bun.lock`.
+React 19, TypeScript, TanStack Start/Router/Query, Tailwind CSS 4, Vite, PostgreSQL. As versões efetivamente usadas estão em `package.json` e `bun.lock`.
 
-## Autoria e direitos
-
-As dependências mantêm suas licenças próprias. Este pacote não atribui uma licença nova ao código da aplicação; autoria, licença de distribuição e demais declarações exigidas pelo edital devem ser confirmadas pelo responsável pela submissão.
+## Autoria 
+Equipe: Eduardo Gonçalves da Luz Silva - Luís Gabriel da Silva - Matheus Lopes Viana Carvalho - Naiara Maia Pazzola - Breno Antônio Alexandrino da Silva
