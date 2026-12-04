@@ -2,7 +2,7 @@
 
 Aplicação de conexão entre cidadãos, oportunidades de trabalho, qualificação e serviços públicos no Recife, com área de gestão pública e controle de acesso.
 
-**Aplicação publicada:** https://nexus-pontes.lovable.app
+**Aplicação publicada:** https://nexus-pontes.app
 
 ## Entrega para repositório e avaliação
 
@@ -20,7 +20,9 @@ Aplicação de conexão entre cidadãos, oportunidades de trabalho, qualificaç�
 | Verificações da entrega | [docs/VALIDACAO.md](docs/VALIDACAO.md) |
 | Histórico original do banco | `drizzle/migrations/` |
 
-O pacote não contém credenciais, matrículas nem registros pessoais de produção; mantém os nomes acadêmicos da equipe fornecidos na AV1. Os scripts de inserção destinam-se a um banco isolado e não são executados automaticamente. A aplicação publicada não foi modificada por esta preparação documental. A AV1 previa previsões de Machine Learning e integrações oficiais ainda não implementadas; consulte `docs/EDITAL.md` antes da submissão.
+O pacote não contém credenciais, matrículas ou registros pessoais de produção.
+Equipe: Eduardo Gonçalves da Luz Silva - Luís Gabriel da Silva - Matheus Lopes Viana Carvalho - Naiara Maia Pazzola - Breno Antônio Alexandrino da Silva
+Os scripts de inserção destinam-se a um banco isolado e não são executados automaticamente. 
 
 ## Execução local
 
